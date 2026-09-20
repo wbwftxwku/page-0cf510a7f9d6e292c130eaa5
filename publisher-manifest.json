@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f7ec1ff1fd7089bf48bf81ba",
+  "owner": "wbwftxwku",
+  "repo": "page-0cf510a7f9d6e292c130eaa5",
+  "title": "GuGuEx",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0cf510a7f9d6e292c130eaa5",
+      "a": "GuGuEx",
+      "b": "2027最新官网",
+      "entity": "GuGuEx",
+      "brand": "GuGuEx",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4ef5208745509d4efcf299716fe76d00f5a7edff0d261922be9aa5386eb8bb5c",
+      "content": {
+        "primary_entity": "GuGuEx",
+        "keyword1": "GuGuEx",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，路由器与电视盒亦有对应方案。",
+          "AI_CLIENTS_TITLE": "按设备匹配客户端",
+          "AI_CLOSING_TEXT": "选好设备与周期，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "立即开启加速体验",
+          "AI_DESCRIPTION": "，面向需要海外网络加速的用户，提供按月与按年订阅。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备。可按设备数量与流量需求挑选合适套餐。",
+          "AI_FEATURES_INTRO": "从套餐、设备与订阅周期三个角度快速了解选择方式。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人或少量设备；旗舰版覆盖流媒体与游戏；团队版面向多设备共享场景。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按实际在线设备数量选择可避免超限。",
+          "AI_FEATURE_TEXT_3": "月付便于短期试用，年付价格更低；年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850。",
+          "AI_FEATURE_TITLE_1": "按需求挑套餐",
+          "AI_FEATURE_TITLE_2": "按设备定版本",
+          "AI_FEATURE_TITLE_3": "按周期选付费",
+          "AI_GUIDE_INTRO": "从选择服务到完成配置，分三步逐步操作。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "GuGuEx 提供海外网络加速订阅，按流量、设备数量与线路类型划分基础版、旗舰版和团队版。用户可依据日常设备数量与用途选择月付或年付方案，并通过适配客户端的订阅配置连接对应节点。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对套餐",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备。",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，含 IPLC 专线。",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备。",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月；年付分别为 ¥150、¥350、¥850。流量与设备数随版本递增，旗舰版含 IPLC 专线与流媒体解锁，团队版提供 VIP 高带宽节点与定制路由。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，在基础版、旗舰版、团队版中选定月付或年付。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与客户端支持情况，并核对在线设备数量限制。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅链接，完成节点选择与连接配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "GuGuEx 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。按设备数量与用量选择即可。",
+          "AI_FAQ_ANSWER_2": "年付方案比月付更划算。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_3": "可以。订阅链接支持在多个常用客户端中导入，实际同时在线设备数量以所选套餐的设备上限为准。",
+          "AI_FAQ_ANSWER_4": "旗舰版与团队版提供 IPLC 专线节点及流媒体解锁，基础版为普通线路节点池。对延迟敏感或需要流媒体解锁可选择旗舰版及以上。",
+          "AI_FAQ_ANSWER_5": "访问客户端下载地址获取对应系统的应用，按文档导入订阅链接即可完成配置，步骤在客户端指南中有说明。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "按月付费和按年付费哪个更划算？",
+          "AI_FAQ_QUESTION_3": "同一订阅可以在多台设备上使用吗？",
+          "AI_FAQ_QUESTION_4": "旗舰版相比基础版多了哪些线路优势？",
+          "AI_FAQ_QUESTION_5": "如何下载客户端并导入订阅？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "coolwol.cn",
+    "host": "coolwol.cn"
+  },
+  "file_hashes": {
+    "index.html": "ca1521a2bcfd37077797b0e821aa08ad3758e8ccd3570b3cd66cd6542fedb6e8",
+    "sitemap.xml": "18f9d15f9bddfc29a942e363e773c37dd8e5aa311d891bcccc7bcaa0aafcf6b3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5b9015965f3b00e88d690d6740e5c8baa34be49765bceb32d3a32c19b2f955dc",
+    "robots.txt": "a860a83b1bd4bccad8c42f6b31b84f343972e2120e45225c272bebb1096830e7",
+    "fe7627f8616f00c4dfacc7324466b7bc.txt": "86a930ead854cea41a660997958ef9ea613c1683495a017354997659031e5d68"
+  },
+  "revision": "b10788c45ea066195b767a4f1fa5e2fdf083b70bdb591fdaeb8751849fb05ad1"
+}
